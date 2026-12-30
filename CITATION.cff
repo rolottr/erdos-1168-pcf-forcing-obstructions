@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this repository if you use the report or the finite verification suites."
+title: "Scale supports and forcing obstructions for Erdős #1168"
+authors:
+  - given-names: Nicolas Fernando
+    family-names: Martini
+    email: nmartini.dev@gmail.com
+version: 0.1.0
+date-released: 2026-12-30
+license: Apache-2.0
+repository-code: "https://github.com/rolottr/erdos-1168-pcf-forcing-obstructions"

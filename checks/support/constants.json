@@ -1,0 +1,14 @@
+{
+  "constants": {
+    "boxes": 90,
+    "cuts": 1296,
+    "equalRanks": 829,
+    "factors": 5937,
+    "lifts": 5729,
+    "matrices": 110592,
+    "requests": 3812,
+    "schedules": 12288,
+    "systems": 1024
+  },
+  "script_sha256": "d9cdd051a665f874b708fda7f107931b7a1db0cbb3b14b3676167794cd8d36c3"
+}

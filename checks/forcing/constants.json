@@ -1,0 +1,14 @@
+{
+  "constants": {
+    "corners": 1728,
+    "covers": 847,
+    "decisions": 256,
+    "graphs": 5789,
+    "intervals": 69545,
+    "pairOnly": 6,
+    "pools": 4096,
+    "triples": 343,
+    "words": 8192
+  },
+  "script_sha256": "1623609373fda56469ce70d17f5331c9892b2b921c75b075a44bf4a4b57b0314"
+}

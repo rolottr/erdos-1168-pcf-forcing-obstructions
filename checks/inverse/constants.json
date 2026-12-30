@@ -1,0 +1,10 @@
+{
+  "constants": {
+    "anchorHits": 38473,
+    "doubles": 36864,
+    "singles": 98304,
+    "splits": 39,
+    "tables": 294912
+  },
+  "script_sha256": "4c4446bb0536d188d69118ff1c766f85077065219b116367a1687de4838fd508"
+}

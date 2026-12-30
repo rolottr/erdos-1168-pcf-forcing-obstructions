@@ -1,0 +1,10 @@
+{
+  "constants": {
+    "cuts": 1743,
+    "greedyHits": 1660,
+    "independentLists": 289,
+    "rankHits": 797,
+    "types": 2078
+  },
+  "script_sha256": "18a88d8e20eb11a2baeecec933a8126944946e9cd5cee0fb551f2fa7611f4ceb"
+}

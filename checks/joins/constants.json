@@ -1,0 +1,11 @@
+{
+  "constants": {
+    "charges": 729,
+    "edges": 183776,
+    "empty": 289,
+    "lifts": 6561,
+    "requests": 175,
+    "tables": 14400
+  },
+  "script_sha256": "7fe86015bf15e3b210340ef501037689a34de27679ba883b444a984ae3ce572b"
+}
